@@ -167,13 +167,26 @@ class EvaluationService
                 // Auto calculation mode
                 $correct = (int) ($data['correct_answers'] ?? 0);
                 $incorrect = (int) ($data['incorrect_answers'] ?? 0);
-                $unanswered = (int) ($data['unanswered_questions'] ?? 0);
+                $hasUnanswered = array_key_exists('unanswered_questions', $data)
+                    && $data['unanswered_questions'] !== null
+                    && $data['unanswered_questions'] !== '';
 
-                $totalSubmittedQuestions = $correct + $incorrect + $unanswered;
-                if ($totalSubmittedQuestions !== (int) $exam->total_questions) {
-                    throw ValidationException::withMessages([
-                        'questions_count' => ["Total questions sum ({$correct} correct + {$incorrect} incorrect + {$unanswered} unanswered = {$totalSubmittedQuestions}) must equal total exam questions ({$exam->total_questions})."],
-                    ]);
+                if ($hasUnanswered) {
+                    $unanswered = (int) $data['unanswered_questions'];
+                    $totalSubmittedQuestions = $correct + $incorrect + $unanswered;
+                    if ($totalSubmittedQuestions !== (int) $exam->total_questions) {
+                        throw ValidationException::withMessages([
+                            'questions_count' => ["Total questions sum ({$correct} correct + {$incorrect} incorrect + {$unanswered} unanswered = {$totalSubmittedQuestions}) must equal total exam questions ({$exam->total_questions})."],
+                        ]);
+                    }
+                } else {
+                    $answeredTotal = $correct + $incorrect;
+                    if ($answeredTotal > (int) $exam->total_questions) {
+                        throw ValidationException::withMessages([
+                            'questions_count' => ["Correct ({$correct}) + Incorrect ({$incorrect}) = {$answeredTotal} cannot exceed total exam questions ({$exam->total_questions})."],
+                        ]);
+                    }
+                    $unanswered = (int) $exam->total_questions - $answeredTotal;
                 }
 
                 $positiveMarks = round($correct * (float) $exam->marks_per_correct, 2);

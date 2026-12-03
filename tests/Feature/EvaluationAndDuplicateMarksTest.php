@@ -114,6 +114,45 @@ class EvaluationAndDuplicateMarksTest extends TestCase
         ]);
     }
 
+    public function test_teacher_can_submit_auto_marks_without_unanswered_questions(): void
+    {
+        Sanctum::actingAs($this->teacherA);
+
+        // Omit unanswered_questions; backend infers 100 - 70 - 20 = 10 unanswered
+        $response = $this->postJson('/api/teacher/submit-marks', [
+            'registration_id' => $this->registration->id,
+            'evaluation_mode' => 'auto',
+            'correct_answers' => 70,
+            'incorrect_answers' => 20,
+        ]);
+
+        $response->assertStatus(200);
+
+        $this->assertDatabaseHas('marks', [
+            'exam_registration_id' => $this->registration->id,
+            'evaluated_by' => $this->teacherA->id,
+            'correct_answers' => 70,
+            'incorrect_answers' => 20,
+            'unanswered_questions' => 10,
+            'final_marks' => 65.00,
+            'is_locked' => true,
+        ]);
+    }
+
+    public function test_teacher_cannot_exceed_total_questions_when_unanswered_omitted(): void
+    {
+        Sanctum::actingAs($this->teacherA);
+
+        $response = $this->postJson('/api/teacher/submit-marks', [
+            'registration_id' => $this->registration->id,
+            'evaluation_mode' => 'auto',
+            'correct_answers' => 80,
+            'incorrect_answers' => 25,
+        ]);
+
+        $response->assertStatus(422);
+    }
+
     public function test_strict_duplicate_marks_prevention_between_teachers(): void
     {
         Sanctum::actingAs($this->teacherA);

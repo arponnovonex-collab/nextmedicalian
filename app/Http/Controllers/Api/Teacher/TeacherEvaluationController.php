@@ -89,7 +89,7 @@ class TeacherEvaluationController extends Controller
             'final_marks' => 'required_if:evaluation_mode,direct|nullable|numeric|min:0',
             'correct_answers' => 'required_if:evaluation_mode,auto|nullable|integer|min:0',
             'incorrect_answers' => 'required_if:evaluation_mode,auto|nullable|integer|min:0',
-            'unanswered_questions' => 'required_if:evaluation_mode,auto|nullable|integer|min:0',
+            'unanswered_questions' => 'nullable|integer|min:0',
         ]);
 
         $marks = $this->evaluationService->submitMarks($request->user(), $request->all());

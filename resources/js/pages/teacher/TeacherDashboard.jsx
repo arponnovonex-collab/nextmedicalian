@@ -115,7 +115,9 @@ export default function TeacherDashboard() {
     if (!studentCard) return 0;
     const correct = parseInt(correctAnswers) || 0;
     const incorrect = parseInt(incorrectAnswers) || 0;
-    const unanswered = parseInt(unansweredQuestions) || 0;
+    const unanswered = unansweredQuestions !== ''
+      ? (parseInt(unansweredQuestions) || 0)
+      : Math.max(0, (studentCard.total_questions || 0) - correct - incorrect);
 
     const pos = correct * parseFloat(studentCard.marks_per_correct);
     const neg = incorrect * parseFloat(studentCard.negative_marks_per_incorrect);
@@ -141,7 +143,9 @@ export default function TeacherDashboard() {
     } else {
       payload.correct_answers = parseInt(correctAnswers) || 0;
       payload.incorrect_answers = parseInt(incorrectAnswers) || 0;
-      payload.unanswered_questions = parseInt(unansweredQuestions) || 0;
+      if (unansweredQuestions !== '') {
+        payload.unanswered_questions = parseInt(unansweredQuestions) || 0;
+      }
     }
 
     try {
@@ -404,14 +408,13 @@ export default function TeacherDashboard() {
 
                     <div>
                       <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                        Unanswered Questions *
+                        Unanswered Questions
                       </label>
                       <input
                         type="number"
                         min="0"
                         max={studentCard.total_questions}
-                        required
-                        placeholder="e.g. 10"
+                        placeholder="Optional (auto)"
                         value={unansweredQuestions}
                         onChange={(e) => setUnansweredQuestions(e.target.value)}
                         className="w-full py-2.5 px-3 text-lg font-bold border-2 border-slate-200 rounded-xl focus:border-slate-600 focus:outline-hidden"
