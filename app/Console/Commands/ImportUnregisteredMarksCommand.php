@@ -6,6 +6,7 @@ use App\Models\Center;
 use App\Models\Exam;
 use App\Models\ExamRegistration;
 use App\Models\Marks;
+use App\Models\ResultSnapshot;
 use App\Models\StudentProfile;
 use App\Models\User;
 use App\Services\PhoneNormalizationService;
@@ -284,8 +285,16 @@ class ImportUnregisteredMarksCommand extends Command
         }
 
         $republished = null;
-        if (! $isDryRun && $this->option('republish') && $exam->isResultPublished() && $stats['new_marks_inserted'] > 0) {
-            $republished = app(ResultProcessingService::class)->publishResults($exam->id, $evaluator);
+        if (! $isDryRun && $this->option('republish') && $exam->isResultPublished()) {
+            $latestVersion = ResultSnapshot::where('exam_id', $exam->id)->max('version');
+            $snapshotCount = $latestVersion
+                ? ResultSnapshot::where('exam_id', $exam->id)->where('version', $latestVersion)->count()
+                : 0;
+            $marksCount = Marks::whereHas('registration', fn ($q) => $q->where('exam_id', $exam->id))->count();
+
+            if ($stats['new_marks_inserted'] > 0 || $snapshotCount < $marksCount) {
+                $republished = app(ResultProcessingService::class)->publishResults($exam->id, $evaluator);
+            }
         }
 
         $this->line(json_encode([

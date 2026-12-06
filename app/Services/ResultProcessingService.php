@@ -253,8 +253,9 @@ class ResultProcessingService
             $newVersion = $currentVersion + 1;
 
             $now = now();
+            $snapshotRows = [];
             foreach ($rankedItems as $item) {
-                ResultSnapshot::create([
+                $snapshotRows[] = [
                     'exam_id' => $exam->id,
                     'exam_registration_id' => $item['registration_id'],
                     'student_id' => $item['student_id'],
@@ -269,7 +270,13 @@ class ResultProcessingService
                     'unanswered_count' => $item['unanswered_count'],
                     'version' => $newVersion,
                     'published_at' => $now,
-                ]);
+                    'created_at' => $now,
+                    'updated_at' => $now,
+                ];
+            }
+
+            foreach (array_chunk($snapshotRows, 500) as $chunk) {
+                ResultSnapshot::insert($chunk);
             }
 
             // Update exam status to result_published
