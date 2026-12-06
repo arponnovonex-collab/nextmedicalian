@@ -17,6 +17,7 @@ import StudentImportWorkflow from './pages/admin/StudentImportWorkflow';
 import TeachersManagement from './pages/admin/TeachersManagement';
 import EvaluationMonitor from './pages/admin/EvaluationMonitor';
 import ResultPublishing from './pages/admin/ResultPublishing';
+import ResultExport from './pages/admin/ResultExport';
 import Reports from './pages/admin/Reports';
 import AuditLogs from './pages/admin/AuditLogs';
 import SettingsPage from './pages/admin/Settings';
@@ -71,6 +72,7 @@ export function App() {
               <Route path="teachers" element={<TeachersManagement />} />
               <Route path="evaluations" element={<EvaluationMonitor />} />
               <Route path="results" element={<ResultPublishing />} />
+              <Route path="result-export" element={<ResultExport />} />
               <Route path="reports" element={<Reports />} />
               <Route path="audit" element={<AuditLogs />} />
               <Route path="settings" element={<SettingsPage />} />

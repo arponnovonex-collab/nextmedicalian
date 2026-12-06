@@ -109,6 +109,7 @@ Route::middleware('auth:sanctum')->group(function () {
         // Results & Merit List Management
         Route::get('/results/preview', [AdminResultController::class, 'preview']);
         Route::post('/results/publish', [AdminResultController::class, 'publish']);
+        Route::get('/results/export-preview', [AdminResultController::class, 'exportPreview']);
         Route::get('/results/export', [AdminResultController::class, 'exportMeritList']);
 
         // Reports & Downloads
