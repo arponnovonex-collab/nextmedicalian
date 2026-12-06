@@ -1,0 +1,657 @@
+SL,Name,Phone,"HSC Batch",College,Branch,"Student Type",Mark
+2,"Mumtahina Kawsar Mitu",1346265120,2026,"Thakurgaon Govt. College",Rangpur,1st,57.5
+3,"Afrinnahar Prity",1791809570,2026,,,1st,46.5
+4,"Sumaiya Mustarin Mamoni",1744385811,2026,"Govt. Nurunnahar Mohila College",Farmgate,1st,36.25
+5,"Shohayla Arifin",1625521872,2025,"Govt. Begum Rokeya College",Rangpur,2nd,32
+6,"Mafia Tabassum Mim",1721550026,2025,"Nilphamari Govt. College",Rangpur,2nd,42
+7,"Md. Sakibul Islam",1522119520,2026,"Cantonment College Jashore",Khulna,1st,52.5
+8,"Mohammad Ali Sarker Ridoy",1531962190,2025,NDC,Rangpur,2nd,50.75
+9,Tanvir,1924111375,2025,STGS,Farmgate,2nd,28.5
+10,"Mamunur Rashid",1330578401,2026,"Dhaka City College",Farmgate,1st,81.25
+11,"Tasnia Zaman",1880589596,2026,MGHSC,Mymensingh,1st,40
+12,"Md. Himel Rana",1760974207,2026,"IGCS, Sirajgonj",Farmgate,1st,68
+13,"Nafiz Islam Nobin",1727742798,2026,"Shahid Bulbul Govt. College",Farmgate,1st,59
+14,"Rafidur Rahman",1705196256,,BAFSD,Farmgate,1st,42.25
+15,Debarati,1797743357,,"Govt. M.M City College, Khulna",,1st,71
+16,"Chadtara Akter",1826179301,2025,"Chittagong Govt. Women's College",Chittagong,2nd,65.25
+17,"Limon Islam",1793823486,2025,"Dhaka City College",Rajshahi,2nd,61
+18,"Farjana Hakim",1616533599,2025,"Govt. Hazi Muhammad Mohsin College",Chittagong,2nd,61.25
+19,"Faiza Raihan",1716106926,2026,"Mahila College, Chattogram",,1st,51.25
+20,"Morshed Islam",1730742999,2026,JGC,Rajshahi,1st,62.5
+21,"Md. Fahmid Sihab",1932713287,2026,"Joypurhat Government College",Rajshahi,1st,46.5
+22,"Afrin Jahan",1975056771,2026,"Govt. Pioneer Girls' College",Khulna,1st,47.75
+23,"Maliha Mehraj Isra",1611566711,2026,"Monirampur Mohila College",Khulna,1st,72
+24,Tasnim,1955465385,2026,"Gaibandha Govt. College",Rangpur,1st,44.5
+25,"Arafat Islam Sourov",1762929808,2026,"Notre Dame College, Dhaka",Motijheel,1st,84.5
+26,"Md. Moksedul Islam",1728126420,2026,"Kurigram Govt. College",Rangpur,1st,52.25
+27,"Tabasum Akther",1825067344,2026,"Rafiqul Islam Mohila College",Farmgate,1st,37.5
+28,"Abrar Zahin",1805431200,2025,"Notre Dame College",Motijheel,2nd,50
+29,"Maiesha Nawar Zaman",1719421955,2025,CPSCR,Rangpur,2nd,52.5
+30,"Shuvescha Tasnim Tamanna",1731616634,2026,"Govt. Begum Rokeya College",Rangpur,1st,57
+31,Sibgatullah,1973773961,2026,"Notre Dame College",Motijheel,1st,72
+32,"Sumaiya Khatun",1722080168,2025,"Palashbari Govt. College",Rangpur,2nd,26
+33,"Sharmin Akter",1762223258,2026,"Shimanta Adarsha College",,1st,42
+34,Tahrima,1401874138,2026,AUC,Mymensingh,1st,28
+35,"Ulfa Naznin Mily",1774321233,2026,"Gurudayal Government College",Mymensingh,1st,50
+36,"Apurba Deb Nath",1881872153,2025,"Chattogram Govt. Model School & College",Chattogram,2nd,44.25
+37,"Sanjida Afrin Sorna",1705126362,2026,"Dhaka Cantonment Girls' Public College",Farmgate,1st,35
+38,"Mst. Sumaiya Akter",1964491768,2025,"Muminunnisa Govt. Mohila College",Mymensingh,2nd,57.75
+39,"Mst. Shanta Akter",1749778216,2025,"Birshreshtha Munshi Abdur Rouf",Farmgate,2nd,70
+40,"Sarowar Hossain Sumon",1816894153,2026,"Bakolia Govt. College","Kazem Ali, Chattogram",1st,89
+41,"MD. Shahriar Nafis",1973340506,2025,"Chuadanga Govt. College",Rajshahi,2nd,23.75
+42,"Mim Islam Wriddhi",1725525303,2026,"Akij Ideal School",Khulna,1st,59
+43,"Ananya Paul Joya",1735784844,2026,"Govt. P.C. College, Bagerhat",Khulna,1st,52.75
+44,"Tasnia Tabassum Mim",1340700888,2025,"Cantonment Public School & College Momenshahi",Mymensingh,2nd,54.75
+45,"Tanisha Wahid Chowdhury",1826474922,2025,"Chittagong College",Chittagong,2nd,35
+46,"Sanam Mostari",1814541125,2026,"Chittagong College",Chittagong,1st,79
+47,"Sadnan Hossain",1821463462,2027,"Mohsin College",Chittagong,1st,48
+48,Shiraj,1308211860,2026,"Dinajpur Govt. College",Farmgate,1st,34.5
+49,"Khatamun Jannat",1784772046,2025,"Ideal School & College",,2nd,56.75
+50,"Sarmin Akter Antora",1402125774,2025,"S.M College, Morrelganj, Bagerhat",Khulna,2nd,52.5
+51,"Mst. Sumaiya Islam Moni",1710954137,,"Manda Thana Girls College",Rajshahi,1st,47.5
+52,"আসমা আকতার",1317852327,2026,"নওগাঁ ডিগ্রি কলেজ, নওগাঁ",রাজশাহী,1st,21.25
+53,Saiyatul,1867773461,2027,R.C.C.I,Rangpur,1st,22
+54,Tasnim,1855676748,2025,CGWC,Chittagong,2nd,67
+55,"Zannatul Ferdus Orpita",1926320213,2025,"Saidpur Govt. Science College",,2nd,57.5
+56,"Mehnaj Moin",1701664657,2026,"Rajshahi College",Rajshahi,1st,51.25
+57,"Isnat Jahan",1302866601,2026,SBGCR,Rajshahi,1st,53.75
+58,"Rumaiya Tasneem",1302500133,2025,"Rajshahi Cant. Public School & College",Rajshahi,2nd,45.75
+59,"Mustika Ishrat",1754380388,2026,NGDC,Rajshahi,1st,61.25
+60,"Tania Naznin Bithi",1795089444,2026,"Rajshahi College",Rajshahi,1st,63.75
+61,"Anowara Khatun",1892144818,2026,"New Govt. Degree College",Rajshahi,1st,50
+62,"Zarin Tasnim Shifa",1773947483,2025,"Rajshahi Cantonment Board School & College",Rajshahi,2nd,46.25
+63,"Mrinmoyi Rani Lagno",1706421590,2027,"Rajshahi Govt. City College",Rajshahi,1st,90
+64,"Nishat Tabassum",1609134241,2026,"Rajshahi Women's College",Rajshahi,1st,50
+65,"Irin Akter",1522115445,2025,"Chittagong Govt. Women College","Chittagong, Chawk-bazar",2nd,72.25
+66,"Mennatun Jannat",1846346733,2026,"Greenland Residential College",Rangpur,1st,32
+67,"Chakia Jannat Nafina",1857981011,2027,"Kapashgola City Corporation Mohila College",Chittogram,1st,38
+68,Suraiya,1540510116,2026,MGMC,Mymensingh,1st,33
+69,"Maisha Sorker Sifty",1923239532,2027,"Govt. Kalachandpur High School and College",,1st,26
+70,Tasnim,1323396424,2026,"Sherpur Govt. College",,1st,43
+71,Tabassom,1700806071,2026,MGMC,Mymensingh,1st,62
+72,"Fatematuj Johora Tajnin",1917538199,2026,"Alamgir Monsur Mintu Memo. College",Mymensingh,1st,42.75
+73,"Sumaya Sawrin Ema",1838449389,2026,"CUET College",Chittagong,1st,49
+74,"Mustakim Shahriar Nihal",1578290440,2026,"Govt. City College, CTG","Kajem Ali School, Ctg",1st,36.5
+75,"মোছাঃ ফায়জুন্নাহার আক্তার",1777939828,2025,"নেত্রকোণা সরকারি কলেজ, নেত্রকোণা",,2nd,30.25
+76,"Sadia Afroze",1739769790,2026,"Muminunnisa Govt. Women's College",Mymensingh,1st,48.5
+77,"Jannatul Mawa Sumaiya",1902001451,2025,"Shaheed Smriti Govt. College",,2nd,66.25
+78,Promi,1766167087,,RUMC,Farmgate,2nd,79
+79,"Ayid Ebne Morshed",1988807282,2026,"Satkania Govt. College",Chawkbazar,1st,65.12
+80,"Jisanul Karim",1522132802,2026,"Patiya Govt. College",,1st,56.5
+81,"Md. Mominur Rahman",1737845350,2026,"Police Lines School & College, Rangpur",Rangpur,1st,50.25
+82,"Israt Jahan Saima",1735552472,2025,AUC,,2nd,49.5
+83,"মুরাইয়া আক্তার মিতু",1844420630,2025,"কলাবাড়ী সরকারি কলেজ",রংপুর,1st,32
+84,"S.M. Nayon",1608468010,2025,"Rangpur Govt. City College",Rangpur,2nd,57
+85,"Iramin Akter",1622246614,2026,"Shahid Syed Nazrul Islam College","Mohila Degree College",1st,56.75
+86,"Eskiog Efat",1880125782,2027,HTDC,,1st,23
+87,"Mehedi Hasan",1586077662,2027,"Govt. City College Chattogram",Chattogram,1st,36.5
+88,Nuha,1895631594,2026,"Abdur Kadir Mollah City College",Farmgate,1st,73.75
+89,"Mumtarin Shuchi",1322215138,2026,"Gaibandha Govt. College",Rangpur,1st,67.5
+90,"Chy Tanjina Ayub",1817711230,2025,"Govt. City College, Chattogram","Chawkbazar, Chattogram",2nd,63.25
+91,"Israth Jahan Sneha",1310187288,2026,R.G.C,Rangpur,1st,65
+92,"Raian Ahomed",1786517372,2025,"Mohsin College",,2nd,59.25
+93,"Mahima Miskat",1316289583,2026,"Naogaon Govt. College",Rajshahi,1st,90
+94,Roza,1408840600,2025,"Ullapara Science College",Rajshahi,2nd,66
+95,Rifatara,1585305139,2026,"Sirajgong Govt. College",Rajshahi,1st,67
+96,"Abida Sultana Sadia",1743762382,2026,SMCR,Rajshahi,1st,57
+97,"Nusrat Jahan Eva",1787335971,2026,"AHM Kamaruzzaman Govt. College",Rajshahi,1st,47
+98,"Ahmed Nabil",1976655314,2025,MGBHS,Motijheel,2nd,67
+99,"Jannat Ara Begum",1729782661,2025,"Cox's Bazar Govt. College",Chattogram,2nd,56
+100,"Yeasir Arafat Emon",1936436739,2026,"Notre Dame College",,1st,46
+101,"Mohammad Foysiul",1844707614,2026,"CUET College",Chattogram,1st,27
+102,"Ar Shadman",1336313470,2026,"Govt. Laboratory High School",Motijheel,1st,62
+103,Sudipto,1724510135,2026,NDC,Motijheel,1st,67
+104,"Mst. Asura Rahaman Irani",1888383693,2026,"Cantonment College, Jashore",Motijheel,1st,40
+105,"Sadia Afrin",1975097847,2025,VNC,Motijheel,2nd,60
+106,"আদিয়া জান্নাত",1334508420,2027,"নিউ গভঃ ডিগ্রী কলেজ, রাজশাহী",রাজশাহী,1st,51
+107,"চৈতি ঘোষ",1721919037,2026,"শেখ আব্দুল ওহাব মন্ডল কলেজ",খুলনা,1st,33.25
+108,"Mahia Binte Hossen",1973370961,2026,"Govt. Women College",,1st,25.25
+109,"Nusrat Jahan Khan",1334925821,2025,GCC,,2nd,51.25
+110,"Md. Ashik Faisal",1932546795,,"Notre Dame College",,2nd,67
+111,"Tofik Hasan",1896434852,2026,"Thakurgaon Govt. College",Rangpur,1st,60.75
+112,"Priyantee Das Tisha",1933222577,2026,"Noapara Model College",,1st,52.5
+113,"Mithila Saha",1352374222,,"Abdul Kadir Mullah City College",Farmgate,1st,40
+114,"Nusrat Jahan",1911273656,2025,"Khulna Govt. Mohila College",Khulna,2nd,67.5
+115,"Md. Atik Khan",1321442149,2027,"Govt. Sundarban College, Khulna",Khulna,1st,
+116,Shirin,1737976270,2026,"Rangpur Govt. City College",Rangpur,1st,43.5
+117,"Sauda Ismail Oishi",1753492680,2025,SSNIC,Mymensingh,2nd,62.75
+118,"Puja Adhya",1312645315,2025,"Satkhira Govt. College",Khulna,2nd,31.5
+119,"Bushratul Islam Bushra",1860929194,2026,"Dr. Mahbubur Rahman Mollah College",Mymensingh,1st,50.75
+120,"S.M. Sazid Pervez",1925602036,2025,"Govt. Shahpur Madhugram College",Khulna,2nd,62.75
+121,"মোঃ আব্দুর রহমান",1760616670,2027,"Rajshahi College",Rajshahi,1st,37.5
+122,"MD: Shahariar Ahamed Shihab",1343575031,2027,"Varendra College",,1st,14.25
+123,"Md. Taheirul Sarker",1754202875,2026,"Tamirul Millat Kamil Madrasah",Rajshahi,1st,19.25
+124,"Md. Mistahul Jannah",1569183953,2027,RGCC,Rajshahi,1st,45.5
+125,"Atkeya Asma",1307258402,2026,"Holy Cross College",Farmgate,1st,74.25
+126,"M.M. Faysal Ahmmed",1608575129,2026,GSAC,Khulna,1st,62
+127,"Nur Us Safi",1774464331,2026,"Rajshahi College",Rajshahi,1st,64.25
+128,Musa,1770480093,2026,"Rajshahi Collegiate College",Rajshahi,1st,67.25
+129,"MD Maruf",1405367054,2025,"Govt. BL College",,2nd,16.25
+130,"Bakibillah Siam",1884947497,2026,"Govt. P.C. College",Khulna,1st,82
+131,"Bakibillah Siam",1884947497,2026,"Govt. P.C. College",Khulna,1st,82
+132,"Shakil Tarafder",1304360053,2026,"Pairahat United College",,1st,72.5
+133,"Hafizur Rahman",1892144417,2026,GHMMC,,1st,38.5
+134,"Mst. Dilruba",1897773520,2026,"Pirgonj Govt. College",Rajshahi,1st,46.25
+135,"Sanjida Afrin",1897701693,2026,"Cantonment Public School and College, Rangpur",Rangpur,1st,
+136,"Mst. Shadia Jannat Afrin",1641010615,2026,"Alamgir Monsur Memorial College",Mymensingh,1st,26
+137,"Mst. Sabrin Islam Saba",1328641942,2026,"Sundargonj D.W. Govt. College",Rangpur,1st,25
+138,"Mst. Ishrat Jahan Eva",1743276188,2026,"Narail Govt. Victoria College",Khulna,1st,50
+139,"Jerin Suraiya Mou",1729852771,2026,"Khulna Govt. Mohila College",Khulna,1st,29.25
+140,"সৈয়দ জোবায়ের হোসেন",1533112906,2026,"সরকারি মজিদ মেমোরিয়াল সিটি কলেজ","বি.কে স্কুল, খুলনা",1st,41
+141,"Forhad Hasan",1795490671,2026,"Satkhira Govt. College",Khulna,1st,25
+142,"Arpon Mukherjee",1967475766,2026,"Tala Govt. College",Khulna,1st,55
+143,"Tanzina Binte Zohir",1799724942,2026,"Govt. M.M. City College, Khulna",Khulna,1st,35
+144,"Umme Mista Samita",1860535527,2025,"Chittagong Govt. Women's College",,2nd,42
+145,"শাওন মাহমুদ",1915431942,2028,"শাহ মখদুম কলেজ, রাজশাহী",রাজশাহী,1st,10
+146,"Parmita Chowdhuri",1580499049,2025,"Government City College",Chattogram,2nd,55.2
+147,"Saifa Tabassum Chy.",1841368167,2025,"Chittagong College",,2nd,57.2
+148,"MD Toufikur Rahman",1608311084,2026,"Notre Dame College, Dhaka",Motijheel,1st,74.27
+149,Fatema,1822333084,2026,"Ispahani Public School and College",Chattogram,1st,31
+150,"Saimun Mostafa Munna",1884752451,2025,"Hazera Taju Degree College",Chattogram,2nd,57.2
+151,"Mosammat Tamjila Mourin (Niha)",1835695310,2025,"Chittagong Govt. City College",Chittagong,2nd,68.2
+152,"Mohammadullah Rabbani",1894775330,2026,"Tamirul Millat Kamil",Farmgate,1st,47
+153,"সুমাইয়া ইয়াছমিন",1716553537,2027,NGDC,,1st,40
+154,"Ankita Chakraborty",1874692010,2026,"Rajshahi College, Rajshahi",Rajshahi,1st,75.75
+155,"Hasina Akter Rifa",1723475570,2027,SBGCR,Rajshahi,1st,
+156,"Khadiza Khatun",1600379363,2026,RGWC,Rajshahi,1st,46.25
+157,"Niluja Yasmin",1300267130,2026,"Alhera Academy School and College",Rajshahi,1st,40
+158,"Mst. Masuma Akter Mosti",1785466915,2027,"Varendra College, Rajshahi",Rajshahi,1st,17
+159,"Mst. Tafannum Rahman",1733869988,2027,"Rajshahi Govt. Women's College",,1st,22
+160,"Most. Isrcat Jannati Ekfa",1318135112,2026,"Gaibandha Govt. Women's College",Rangpur,1st,55
+161,"Afia Joynob Medha",1774639591,2026,"Palashbari Govt. College",Rangpur,1st,47
+162,"Farhan Zaman",1791499958,2027,"Rajshahi Govt. City College, Rajshahi",,1st,40
+163,"Masfik Rahman Siam",1317326505,2025,"Rajshahi Shikkha Board Govt. College",Rajshahi,2nd,60.75
+164,"Sanjid Hossan Rohan",1745724256,2026,SSNIC,Mymensingh,1st,53.75
+165,"Mst. Mithila Aktaro",1763771872,2026,"Holy Cross College",Farmgate,1st,53.5
+166,"Nusrat Jahan",1934260056,2026,"Narail Govt. Victoria College",Khulna,1st,76
+167,"Maruf Hasnat Basunia",1787997592,2026,"Saidpur Govt. College",Rangpur,1st,39
+168,"MD. Riaj Akondo",1831919035,2026,"Gaibandha Govt. College",Rangpur,1st,41
+169,"Khalid Hasan",1858620354,2026,LSCR,Rangpur,1st,23
+170,Nokshi,1732175093,2025,RGWC,Rajshahi,2nd,65.25
+171,"Mahid Hasan",1757990599,2025,"Rajshahi Govt. City College",,2nd,58
+172,"Muminatun Nesa",1732226084,2025,"Rajshahi Govt. Women's College",Rajshahi,2nd,63.75
+173,"Maria Rahaman",1765970957,2026,"Narail Govt. Victoria College",Khulna,1st,62.25
+174,"Sifat Jahan",1325025983,,R.G.C,,1st,71.25
+175,"Jowaira Sultana",1879094924,2026,"Chittagong Govt. Women's College",Chattogram,1st,38.75
+176,"Mst. Jiniya Akther Ela",1725191123,2025,"Rajshahi Govt. Women's College",Rajshahi,2nd,32
+177,"Tamim Naeem",1759255013,2026,"Rajshahi Court College",,1st,44.25
+178,"Arnob Chowdhury",1811488718,2026,"Hathazari Govt. College",Ctg.,1st,53.25
+179,"Puja Debnath",1334689416,2025,"Thakurgaon Govt. College",Rangpur,2nd,53.75
+180,"Abid Shahriar",1891929246,2026,CCPC,"Kazem Ali",1st,56.75
+181,"Ayesha Mim",1608602353,2027,"Kapashgola City Corporation Mohila College",Chattogram,1st,13
+182,"Mst. Shakila Akter Khushi",1717668026,2025,"Thakurgaon Govt. College",Rangpur,2nd,47
+183,"Sayeda Aklima Mahejabin",1572911694,2025,"Govt. City College",Chattogram,1st,41.5
+184,"Noushin Hoque",1351938070,2026,AKMCC,Farmgate,1st,62.5
+185,"Zarin Tasnim Dighi",1303499959,2026,"Nageswari Government College",Rangpur,1st,35.25
+186,"Ayesha Fahmida",1312068203,2025,"Joypurhat Govt. College",Farmgate,2nd,53
+187,"MD. Nahid Hasan",1778625256,2025,SKCR,Rajshahi,2nd,30.75
+188,"Jannatul Nayma Jharna",1880941560,2027,"Govt. Hazi Muhammad Mohsin College",Chattogram,1st,51.25
+189,"Rodela Akter Jothi",1409822093,2025,"Abdul Kadir Mollah City College",Farmgate,2nd,49.75
+190,"Esa Moni",1898513943,2026,"Govt. Debendra College",Farmgate,1st,43.75
+191,"Jannatul Afia",1346896679,2026,"Madhupur Shahid SMC Smrity Higher Secondary School",Farmgate,1st,47.25
+192,"Ashraful Alam Mahim",1627008622,2026,"Ispahani Cantonment Public School and College, Cumilla",Farmgate,1st,52
+193,"Md. Tanvir Islam Mithun",1402566264,2026,"Dhaka College",Farmgate,1st,53
+194,"MD: Sha-alum Hossen Jim",1777985582,2026,"Cantonment College Jashore",Farmgate,1st,42
+195,"MD. Sabbir",1733907605,2025,"Dhaka City College",Farmgate,2nd,37
+196,"Arnest Barua",1710013986,2027,"Govt. City College, CTG",,1st,34
+197,"Nowshin Jahan",1403882256,2024,"Birshrestha Munshi Abdur Rouf Public College",Farmgate,1st,69.25
+198,"Abdur Rahman Afif",1795539884,2026,"Khulna Public College",Khulna,1st,62
+199,"Mysha Farzana Ishita",1805109654,2026,"Govt. M.M. City College, Khulna","B.K. School",1st,48
+200,"Shamprity Zaman Abonee",1950663440,2025,"Govt. Pioneer Women's College, Khulna",Khulna,2nd,51
+201,"Fatama Jannat Saba",1997119765,2026,"Narail Govt. Victoria College",Khulna,1st,53.25
+202,"Sumaya Yeasmin Ruba",1772145952,2026,GMMCCK,Khulna,1st,48
+203,"Tasnim Bushra",1610242359,2026,"Govt. Hazi Mohammad Mohsin College",Chattogram,1st,60
+204,Maheer,1306720987,2026,CCPC,,1st,30
+205,"Sajeda Karim",1537471510,2027,"City College",Chattagram,1st,74
+206,"Sadia Sawsan",1943110653,2026,"Chittagong College",Ctg,1st,79
+207,"Saima Majid Ispa",1321828203,2025,"Hazera Taju Degree College",Chattagram,2nd,55
+208,"Jannatul Ferdous Juthi",1341887580,2027,NGDC,Rajshahi,1st,31
+209,"Md Adnan",1361418298,2025,GCCC,Ctg,2nd,48
+210,Homyra,1716220146,2025,NGDC,Rajshahi,2nd,66.5
+211,Amee,1916311161,2026,MGC,,1st,74.5
+212,"Tarekur Rahaman",1818938736,2026,GHMMC,"Kazem Ali, CTG",1st,61
+213,"Prithela Rani Roy Authi",1756946371,2025,"Rajendrapur Cantonment Public School and College",Farmgate,2nd,53.75
+214,"Fahim Ahmad Nobel",1937571657,2025,"Agricultural University College",Farmgate,2nd,51.25
+215,"Saber Hossen Jitu",1829020987,2026,"Abdul Kadir Mollah City College",Farmgate,1st,52.25
+216,"Safia Jannat Sayema",1309950150,2026,"Abdul Kadir Mollah City College",Farmgate,1st,16.2
+217,"Md. Ibtisam Sarker",1814953392,2026,"Notre Dame College, Dhaka",Motijheel,1st,35.6
+218,"Namira Nuzhat",1998541000,2026,Muminunnisa,Mymensingh,1st,76.25
+219,"Shahodat Hosen",1614973582,2026,"Govt. Nazrul College",Mymensingh,2nd,69.75
+220,"Anika Tasnim",1645718284,2025,"Rajshahi Govt. College",Rajshahi,2nd,62
+221,"Nusrat Jahan",1540645445,2026,"Adamjee Cantt. Public School and College",Farmgate,1st,50.75
+222,Tahia,1576563373,2025,"Rajuk Uttara Model College",Farmgate,2nd,56.25
+223,"Jafrin Jahan",1980270212,2026,"Shahid AHM Kamaruzzaman",Rajshahi,1st,33.75
+224,"Tabita Shimran Bushra",1929520078,2026,NDC,Motijheel,1st,48.25
+225,"Partha Das",1339185610,2027,"Govt. Science College","Tejgaon College, Farmgate",1st,41.25
+226,"MD: Nazmul Baki",1312317370,2026,"Tamirul Millat Academy Kamil Madrasah",FMC,1st,53
+227,"Sumaiya Akter Sweety",1767775248,2026,"Kurigram Govt. College",Rangpur,1st,20.25
+228,"Afrin Sultana",1779495562,2025,LSCS,Rangpur,2nd,60.25
+229,"Afia Fatima",1732411590,2026,"Muminunnisa Govt. Women College",Mymensingh,1st,49.5
+230,"আনিকা আক্তার",1717279461,2026,RGWC,Rajshahi,1st,48.25
+231,"Devdut Chowdhury",1838867386,2026,AMC,Mymensingh,1st,68.25
+232,"Nishi Akter Sinha",1835677787,2026,"Gopalganj Govt. College",Farmgate,1st,63.75
+233,"MD. Mustafizur Rahman Imran",1973010914,2026,"Sherpur Govt. College",Farmgate,1st,40
+234,Nahian,1402263344,2026,"Chuadanga Govt. College",Farmgate,1st,57
+235,"Sadia Afrin Lisa",1992280209,2026,"Dhaka City College",,1st,58.75
+236,"Mumtahana Binte Mohi",1300020751,2026,"Adamjee Cantonment College",Farmgate,1st,44
+237,"Marcia Akter",1790801515,2025,"North City College","ফার্মগেট (Farmgate)",2nd,53.5
+238,"মো: মোশারফ হোসেন",1577315058,2026,CSCR,,1st,34
+239,"Madhurja Roy",1847927293,2026,,Rangpur,2nd,48.5
+240,"Md Asadullah Al Munib",1930008570,2027,"Dhap-Satgara B.M. Model Kamil Madrasah",Rangpur,,15.5
+241,"Dipu Barmon",1799426161,2025,"Govt. Aftabganj Degree College",Rangpur,2nd,46.25
+242,"Shahadat Hossen Shahariar",1334045152,2025,"Mozbulor Rahman Govt. College, Pan",Rangpur,2nd,41.5
+243,"Maisha Akter Nisita",1774107927,2026,NGDC,Rajshahi,1st,69.5
+244,"Shayla Mehejabin",1920196334,2025,"AGGSC (Azimpur Govt. Girls School and College)",Farmgate,2nd,61.75
+245,"Atiya Israt",1784015244,2026,"Tamirul Millat Mohila Kamil Madrasah",Farmgate,1st,72
+246,Sadman,1746889496,2026,"Adamjee Cantonment College",Motijheel,1st,50.75
+247,"Prapti Biswas Brinda",1632224497,2026,"Cambrian School & College",Farmgate,1st,32
+248,"Chinmoy Dev",1404996824,2026,"Shahid Syed Nazrul Islam College",,1st,57.75
+249,"Tasfi Hasan",1913459778,2026,"Notre Dame College Mymensingh",Mymensingh,1st,52.5
+250,"Himel Sarker",1779232236,2026,"Shahid Syed Nazrul Islam College",Mym.,1st,73.5
+251,"Jeenat Jahan Hema",1575007474,2025,"Holy Cross College",Farmgate,2nd,74
+252,"Samia Rohman",1919297695,2026,"Holy Cross College",Farmgate,1st,30.22
+253,"Mahir Muntashim",1914778644,2026,"Govt. KC College, Jhenaidah",Farmgate,1st,43.75
+254,Jami,1836848339,2025,CCPC,Chattogram,2nd,31.5
+255,"Maisha Maliha",1689011676,2025,"Tongi Government College",Farmgate,2nd,52.75
+256,"Samira Yesmin Ela",1835328861,2026,"Govt. Model School & College",,1st,37.5
+257,"Samiha Rahman",1725759161,2027,MGMC,Mym.,1st,33.75
+258,"Joyotikana Sarker",1982424391,2026,"Govt. M.M. City College, Khulna",Khulna,1st,60
+259,"Fabliha Ebnat Parisha",1687301515,2026,"Holy Cross College",Farmgate,1st,56.5
+260,Tahsan,1999736051,2026,DMRC,Motijheel,1st,48
+261,"Suraiya Bintey Raihan",1610997158,2026,"Lakshmipur Govt. College",Farmgate,1st,52.75
+262,Raisha,1722823440,2026,NGDC,Rajshahi,1st,56.5
+263,"MD: Asadul Islam",1731932539,2026,GGCC,"Tejgaon College",1st,63.25
+264,"Margiya Jannat Mim",1850330380,2026,"Kurigram Govt. Women College",Rangpur,1st,46.25
+265,"MD Hasmatullah",1601162317,2026,"Mohsin College",,1st,50.5
+266,"Salman Rahman",1687240911,2026,"Chittagong College",Chawkbazar,1st,65
+267,"Abeer Ibn Aman",1743699121,2025,"Model Ctg",Ctg,2nd,63.75
+268,"Habiba Tabassum Fateha",1855366439,2027,MCC,Chattogram,1st,13
+269,"Abrar Faiaz Tahmin",1711068292,2026,"Govt. Hazi Mohammad Mohsin",,1st,62.5
+270,"Itmam Farzin",1840260886,2026,"Govt. Hazi Muhammad Mohsin College",Chittagong,1st,46.25
+271,"Miftahul Jannat Triply",1302186180,2026,"Rangpur Govt. College",Rangpur,1st,56
+272,"Srotoshini Roy",1403362047,2025,"Cantt. Public School and College",,2nd,42.25
+273,"Abdur Rob",1327251488,2026,"Govt. Science College","Tejgaon College",1st,82.75
+274,"Md. Mehedi Hasan",1766817946,2025,"Dhaka City College",Rajshahi,2nd,61.5
+275,"Md. Ratul",1729486578,2025,"Dhaka College",Rajshahi,2nd,67.25
+276,Rokonozzaman,1340349819,2026,"Naogaon Govt. College",Raj.,1st,56
+277,"Mohammad Sayad Uddin Tahsin",1976015184,2028,"Govt. Brajalal College, Khulna",,1st,61.25
+278,Sumana,1307439820,2026,RGWC,,1st,43.75
+279,"Nishat Tasnim",1780273691,2027,"Naogaon Govt. College",Rajshahi,1st,29.25
+280,"Abdullah Al Mamun",1855537990,,"Shahid A.H.M. Kamaruzzaman",Rajshahi,1st,36.25
+281,"Atiq Abdullah",1581231762,2026,BACC,Farmgate,1st,72.5
+282,"Kazi Joynia",1680335080,2026,MGWC,Mymensingh,1st,52.5
+283,"MD: Shoha Ovi",1847715801,2027,G.G.C,Ctg,1st,35.25
+284,"Salman Ahmed",1819477540,2026,"Dhaka College","Tejgaon College",1st,70
+285,Tasnim,1345377457,2026,"City College, Khulna",Khulna,1st,52.75
+286,"Salauddin Ahmed Shimul",1572937578,2026,AMMC,,1st,40.5
+287,"Mahi B Rashid",1728712736,2026,"Anondo Mohon College",Mymensingh,1st,76.75
+288,"Ummay Aiman Noor",1883004447,2026,"Govt. Hazi Muhammad Mohsin College",Chattogram,1st,63.5
+289,"Sangida Akter Sammi",1301489238,2026,"Muminunnisa Govt. Women's",Mymensingh,1st,76.25
+290,"Rifat Ara Sadia",1315391050,2026,"Naogaon Govt. College",Rajshahi,1st,53
+291,"Dewan Md. Azizul Hakim Saif",1753558999,2026,"Uttara High School & College",Farmgate,1st,53
+292,"Nishat Naznin Nabila",1660167789,2026,"Chittagong College",Chattogram,1st,45.25
+293,"Suraia Tabassum",1670327316,2026,"Chittagong Govt. Women College",Chittagong,1st,53.25
+294,"Shahiduz Zaman Bappy",1841286683,2025,"Cox's Bazar Govt. College","Kasem Ali High School (Ctg)",2nd,55
+295,"Md. Sabbir Hossain Naim",1605064687,2026,"Nawabganj Govt. College",Rajshahi,1st,32
+296,"MD. Safayetul Islam",1795656847,2025,"Bogura Govt. College",Rajshahi,2nd,20
+297,"কাওসার আলী",1308296467,2026,"নবাবগঞ্জ সরকারী কলেজ",রাজশাহী,1st,41
+298,"Fariha Tahsin",1788401535,2026,"Sirajganj Govt. College",Farmgate,1st,41
+299,"Afroja Yeasmin",1979413004,2025,"Govt. Hazi Mohammad Mohshin College",Chittagong,2nd,
+300,"Mubasshina Jannat Tuhi",1833630667,2026,"Chattogram College",Chattogram,1st,
+301,"Zahin Raidah",1745236487,2026,"Chittagong College",Chattogram,1st,
+302,"Aflaha Arshi",1870267866,2026,"Chittagong College",Chattogram,1st,
+303,"Mst. Jim Fariya",1872589399,2025,"Police Lines School & College, Rangpur",Rangpur,2nd,29.75
+304,"Bijoy Das",1860574808,2025,DMRC,Farmgate,2nd,55.5
+305,"Priya Rani Sarker",1737716316,2026,"Police Lines School and College",Rangpur,1st,57.5
+306,Tasnin,1810391562,2026,"Lion's School and College",Rangpur,1st,21.25
+307,"Rajia Sultana",1758348951,2026,"Rohanpur Yusuf Ali Govt. College",Rajshahi,1st,45.75
+308,"Nushrat Jahan",1601579073,2026,"Ibn Taimiya College",Farmgate,1st,51.75
+309,"AFM Naif Wasik Kabbo",1861673300,2026,"Notre Dame","Motijheel Colony High School",1st,65.25
+310,"Mst. Kaniz Suborna Rikta",1844353080,2026,"Shahid Buddhijibi Govt. College",Rajshahi,1st,45.75
+311,"Md. Riaz Islam",1775938391,2027,"Haragach Govt. College",Rangpur,,15
+312,"Most. Anika Tasnim",1747383636,2025,"Rajshahi Cantonment Public School and College",Rajshahi,2nd,17
+313,"MD. Jenatul Mustakim Ashik",1835088223,2026,"Adamjee Cantonment College",Farmgate,1st,12
+314,"Tofayel Ahamed",1306893291,2026,"Cantonment College, Jashore",Farmgate,1st,
+315,"Tasmim Akter",1884557368,2026,"Narsingdi Govt. College",Farmgate,1st,62.75
+316,Sanjida,1794243024,2025,"Satkhira Govt. College",,,54
+317,"Most. Rokaiya Yesmin Ritu",1761384593,2026,RGC,Rangpur,1st,53.5
+318,"Rifa Akter",1761780414,2026,"Abdul Kadir Mollah City College",Farmgate,1st,59.75
+319,"Nondine Roy",1403303336,2026,"Govt. Pioneer Mohila College, Khulna",Khulna,1st,58
+320,Rukaiya,1300344250,2026,"Govt. Mahtab Uddin College",Khulna,1st,57
+321,"Shayala Sabrin",1948089101,2026,"Satkhira Govt. College",,1st,53
+322,"Roza Zabir",1711271900,2025,"Khulna Girls College",,2nd,55.25
+323,"Kazi Ebhidur Haque",1577595763,2026,DKM,Farmgate,1st,50
+324,"Taslim Uddin",1764642254,2026,CCPC,,1st,55.75
+325,"Srabon Sarkar",1738054053,2027,RGC,Rangpur,1st,55
+326,"Tahsin Zaman Rizwan",1920393679,2026,EUSC,Farmgate,1st,80.25
+327,"Jannatul Ferdaus",1904737572,,"Govt. MM City College",,2nd,58.25
+328,"Upoma Ghosh",1917272300,2026,"Govt. Pioneer Girl's College",,1st,57
+329,"Anthi Biswas",1306671858,2026,"Banda School and College",Khulna,1st,67
+330,"Shamnita Zaman Ananee",1922393985,2025,"Govt. Pioneer Women's College",Khulna,2nd,53.25
+331,"Sabiha Mahabub",1720125176,2026,"Govt. Pioneer Women's College",Khulna,1st,49
+332,"Sudipto Karmakar",1967961447,2026,"Govt. M.M. City College",,1st,48
+333,"Md. Sifatur Rahman",1988310390,2026,"Govt. Hazi Mohammed Mohsin","Kazem Ali School & College",1st,64
+334,"Taufik Ahmed",1716642012,2027,GMMCCK,Khulna,1st,59.25
+335,"Tasfia Mohsina",1952317892,2026,"Govt. M.M. City College",,1st,75
+336,"Mahia Akter",1799100188,2026,"Narsingdi Science College",Farmgate,1st,52.25
+337,"Mst. Habibun Nahar Happy",1986197046,2026,"Rangpur Govt. College",,1st,58.75
+338,"Afrin Mow Anisha",1742626828,2026,"Mohanpur Govt. Degree College",,1st,51
+339,"Abul Hasnat Md Hero",1846757639,2025,HTDC,,2nd,53
+340,"Ankita Bhowmik",1522129281,,"Narail Govt. Victoria College",,2nd,47
+341,"Mst. Homya Afya",1322767107,2026,RGWC,Rajshahi,1st,53
+342,"Nafisa Tasnim (Momo)",1772904888,2026,"R.G.C. (Rangpur Govt.)",Rangpur,1st,53.75
+343,"Sidratul Muntaha",1811842673,2026,"Kapasgula Mohila College",Chattrogram,1st,66.25
+344,"Athar Noore Sadaf",1632234484,2026,"Darul Ulum Kamil",Chattagram,1st,75
+345,"Rifah Tasfia",1798990405,2025,"RCCI Public School and College",Rangpur,2nd,54
+346,"Sheikh Ishaan Ashraf",1724172756,2026,"Notre Dame College, Dhaka",Motijheel,1st,79.25
+347,"Md. Shahadat Islam Sourov",1714940646,2026,"Notre Dame College",Motijheel,1st,68.25
+348,"Md. Musfik Jahan Mahim",1969711236,2026,"Notre Dame College",Motijheel,1st,65.75
+349,"Nawshin Islam",1754328987,2026,"Khulna M.M. City College",Khulna,1st,58
+350,"Abeid bin Amin",1715273546,2027,"Govt. Sundarban Adarsha College",Khulna,1st,57
+351,"MD. Abu Rayhan",1319135322,2025,"Nasirganj Degree College",,2nd,14.25
+352,"Jyotika Sarker Mithila",1741196963,2026,"Viqarunnisa Noon School & College",Farmgate,1st,52.25
+353,Fatema,1310656670,2025,"Saheed Police Smrity",Farmgate,2nd,33.25
+354,"S M Hasan",1847731643,2026,"Gopalganj Govt. College",,1st,56.25
+355,"MD Ayman Tahmid",1608404901,2026,"Adamjee Cantonment College",Farmgate,1st,17.5
+356,"Rukaiya Islam Shimu",1796124363,2026,"Narail Govt. Victoria College",Khulna,1st,62.75
+357,"Ramisa Afaf Sima",1840088222,,"Chittagong Govt. Women's College",Chattogram,1st,57.75
+358,"Md. Al-Amin Sarkar",1625683927,2026,RGMSC,Raj.,1st,65.25
+359,"Maliha Binte Zaman",1916496469,2026,"Narail Govt. Victoria College",Khulna,1st,45
+360,"Anamul Hoque",1881436946,2026,"Tamirul Millat Kamil M.",Farmgate,1st,21.75
+361,"Nusrat Jahan Nazifa",1735959132,2026,"Rajshahi College",Rajshahi,1st,67.5
+362,Porosh,1744355385,2026,NDC,Farmgate,1st,66
+363,"MD. Shakibul Hasan",1797927382,2027,"Rajshahi Court College",,,37
+364,"Jayeeta Mitra",1318677059,2026,"Satkhira Govt. College",,1st,35.25
+365,Murad,1751785378,2027,"Rangpur Govt. City College",Rangpur,1st,35.25
+366,Konika,1317788371,,,,2nd,52.75
+367,Jase,1725592792,2026,"Joypurhat Govt. College",Rajshahi,1st,62.25
+368,"S.M. Jovod Ahobob",1913323346,2026,SSNIC,MYM,1st,20.5
+369,"Mortaha Rahman Sneha",1317984502,2026,"Naogaon Govt. College",Rajshahi,1st,51.25
+370,"Umme Ayman",1638748751,2026,"Govt. Ashek Mahmud College, Jamalpur",Mymensingh,1st,33.75
+371,"Ahammad Hossain",1538272685,2026,"Humdard Public College",Farmgate,1st,53.5
+372,"Dip Kumar Pramanik",1738537710,2027,"Rajshahi College",Rajshahi,1st,59.75
+373,"Nasrin Jahan",1753012701,2025,R.C,Rajshahi,2nd,64.5
+374,"Fatema Akter (Jhorna)",1791076030,2025,"Dasar Govt. Mohila College",Farmgate,2nd,62.5
+375,"Md. Faridul Islam Fardaus",1876798058,2026,JGC,Raj.,1st,59.75
+376,"Jeba Tahsin",1531313751,2026,"Govt. Pioneer Mohila College",Khulna,1st,51.25
+377,Muhammad,1932756758,2025,SJC,Farmgate,2nd,47.25
+378,"Abdur Rahman",1612452216,2026,DMRC,FMC,1st,62.75
+379,"Rokaiya Akter",1647220407,2026,"Cantonment Public School and College, Saidpur",Rangpur,1st,44.25
+380,"Sakib Al Hasan",1878959830,2026,"Narsingdi Science College",Farmgate,1st,23.5
+381,Smita,1779342098,2026,,,1st,57.25
+382,"Jannatul Mawaya",1991325171,2026,"Satkhira Govt. College",,1st,54
+383,Mariam,1777874676,2026,"Madaripur Govt. College","Tejgaon, Farmgate",1st,56.25
+384,"Sayed Tanvir Rahman",1681327907,2025,"Sundarban Adarsha College, Khulna","Shantidham More, Khulna",1st,46.75
+385,"Sumia Islam Jui",1948912573,2025,"Noapara Model College",Khulna,2nd,63
+386,"Borno Debnath",1966552274,2025,"Govt. M.M. City College, Khulna",,2nd,49.25
+387,"Aysha Siddika",1797165162,2026,"Majida Khatun Govt. Women College",Rangpur,1st,35
+388,"Sumiya Nur Sin",1706423079,2026,"New Degree College",Rajshahi,1st,52
+389,"Md. Mahfuz Ul Anam",1779800362,2026,SGSC,,1st,65.75
+390,"Mahabuba Jannat",1793311688,2026,CPSCS,,1st,51.5
+391,Aman,1751939820,2026,"Rajshahi College",,1st,63
+392,"Rimu Akter",1735975016,2026,"Rohanpur Yousuf Ali Govt. College",Rajshahi,1st,54
+393,"Bidisha Grain",1791431033,2025,"Govt. Pioneer Girl's College, Khulna",Khulna,2nd,61
+394,"এস. এম. রাইনা রোজ",1722168389,2026,"আজিজুর রহমান কলেজ",খুলনা,1st,76.25
+395,"MD. Rifat Bin Nur",1986497623,2027,BAFSK,Farmgate,1st,58
+396,"Most. Rubaiya Khatun",1784142491,2025,"Moshjid Mission Academy",Rajshahi,2nd,67.25
+397,"Ankita Halder Broti",1676513018,2026,"Khulna Govt. Girls College",,1st,52.25
+398,"Motashir Billah",1320762058,2026,"Dinajpur City College",Farmgate,1st,16.75
+399,"Musfia Nushrat",1871740998,2026,"Mohsin Ctg",Ctg,1st,69
+400,"Md. Beni Amin",1317329733,2026,"Notre Dame College",,1st,87.5
+401,"Tahsina Rahman Tanha Mim",1728626140,2026,"Abdul Kadir Mullah City College",Farmgate,1st,52.25
+402,"Shuvasish Dhali",1575817702,2026,"B.N College Khulna",,1st,41.25
+403,"প্রিতম রায়",1934246485,2026,"নেহালপুর স্কুল এন্ড কলেজ",খুলনা,1st,70
+404,"Md. Jubayer",1304481368,2026,"Govt. B.L. College",Khulna,1st,23.75
+405,ENR,1797496481,2025,"BN College",Khulna,2nd,55
+406,"Fariha Tabassum",1304719662,2025,"Joypurhat Govt. College",Farmgate,2nd,66.75
+407,Saminur,1774863789,2026,"Tala Govt. College",,1st,55.75
+408,Arnob,1322668653,2026,SSNIC,,1st,52.5
+409,Murshida,1719580730,2027,MWMC,Mymensingh,1st,40.25
+410,"Jannati Khatun",1743807956,2026,"Taragonj W/E Kamil Madrasha",Rangpur,1st,12
+411,Asina,1790976206,2027,"Padma Govt. College",Rajshahi,1st,40.5
+412,"Md. Imam Mahdi Hasan",1774408565,2025,"Rangpur Govt. College",Rangpur,2nd,40.25
+413,"Mehedi Hasan Mahin",1881684005,2025,"Bright College",,,27.5
+414,"Dristi Roy",1331415099,2025,"Saidpur Govt. Science College",Rangpur,2nd,54.25
+415,Tina,1946638401,2026,"Dhaka City College",Farmgate,1st,32.5
+416,"Md. Ramim Sheikh",1821264647,,"Khulna Govt. College",,1st,42.25
+417,"Israt Jahan Emu",1782394107,2025,"Rajshahi Govt. City College",Rajshahi,2nd,55
+418,"Sumaiya Akhtar Dipti",1518906034,2025,RGCC,Rajshahi,2nd,65.5
+419,"ফারিন হোসেন আনিকা",1406579644,,"মুমিনুন্নিসা সরকারি মহিলা কলেজ",ময়মনসিংহ,1st,47.75
+420,"Saad Bin Ashaik",1741035013,2026,"Khulna Public College",Farmgate,1st,62.5
+421,"Masuma Akter Borsa",1752360568,2026,S.B.G.C,Rajshahi,1st,45.5
+422,"Sabina Farmim Setu",1348168412,2026,"Lalmohon Ha-mim College",Farmgate,1st,61.25
+423,"Md. Samiul Huda Shrabon",1720940877,2026,"Sirajganj Govt. College, Sirajganj",Farmgate,1st,47.5
+424,Shihab,1779112589,2026,"Notre Dame College",Farmgate,1st,78.75
+425,"Mahbub Sobhan",1715194352,2026,"Notre Dame College",Motijheel,1st,79
+426,"Homyra Labiba",1712135886,2026,"New Govt. Degree College",Rajshahi,1st,52.5
+427,"MD. Shahriar Islam Shijan",1581917580,2026,"Varendra College",Rajshahi,1st,70
+428,"Mahfuza Jannat",1705020928,2026,"Holy Cross College",Farmgate,1st,70.25
+429,"Tanjim Tasnimul Ferdous",1649305475,2026,"H.C.C (Holy Cross College)",Farmgate,1st,57.75
+430,"Abida Sultana",1758077131,2025,"Govt. Pioneer Girls College",Khulna,2nd,63.5
+431,"Sabrina Akter Shraboni",1714837806,2026,"Saidpur Govt. Science College",Rangpur,1st,55.5
+432,"Sabiha Tabassum Snigdho",1708555749,2026,"Rangpur Govt. College, Rangpur",,1st,60.25
+433,"Lamia Khanam Tasin",1342673399,2026,Muminunnisa,Mymensingh,1st,75.25
+434,"MD. Touhidul Islam",1889267557,2026,"Govt. Ashekane Awlia Degree College",,1st,67.75
+435,"Maisha Chowdhury",1740212796,2026,"Jaldhaka Govt. College",Rangpur,1st,47.5
+436,"Juairiya Jannat (Ukty)",1773316021,2026,"Nageswari Govt. College",Rangpur,1st,52.25
+437,"MD. Rakibul Hasan",1844325302,2026,"Netrokona Govt. College",Mymensingh,1st,47.75
+438,Popy,1762957686,2026,"Rangpur Government College",Rangpur,1st,16
+439,"Alisha Rabbi",1791331173,2025,"Rajshahi Govt. Women's College",Rajshahi,2nd,40.5
+440,"Retu Rani",1728982370,2026,"Naogaon Government College",Rajshahi,1st,72.75
+441,"Syed Ahammed Tushar",1572331856,2026,"Rangpur Govt. College",Rangpur,1st,48
+442,"Ruhi Afsana",1734928301,2026,"Naogaon Government College",Rajshahi,1st,63.75
+443,"MD. Asrat Hossain Rayhan",1341308891,2026,"Northland Model S&C",Rangpur,1st,58.75
+444,"Meghla Talukdar",1891777543,2026,"Nawab Siraj Ud-Doula Govt. College",Farmgate,1st,30
+445,"Safa Tasfia",1773605044,2026,CPSCR,Rangpur,1st,73.25
+446,"Humayra Binte Harun",1761312653,2026,"Rangpur Govt. City College",Rangpur,1st,68.5
+447,"Asir Zawad",1312811062,2026,"Darunnazat Siddikia Kamil Madrasah",Farmgate,1st,47.25
+448,"MD. Ashfak",1813175539,2026,"Govt. City College",Chattogram,1st,76.25
+449,"Most. Afra Yasmin",1344687779,2026,"Rangpur Govt. College",Rangpur,1st,52.25
+450,"MD. Masum Reza",1737617292,2025,NGDCR,Rajshahi,2nd,72.5
+451,"Sumaia Binte Mahfuj",1783978576,2026,"New Govt. Degree College",Rajshahi,1st,65
+452,Samsi,1764069915,2026,"Joypurhat Girls' Cadet College",Rangpur,1st,68.25
+453,"Md. Shahnewaz Alam Ninob",1729542113,2025,"New Govt. Degree College",Rajshahi,2nd,53.75
+454,"Asifa Akter Asha",1745397578,2026,"Varendra College, Rajshahi",Rajshahi,1st,48.75
+455,"ABI Rouf",1518736766,2026,NDC,Farmgate,1st,83.5
+456,"Zubayer Ahmed Dipu",1946463516,2026,"Kamruzzaman College",Rajshahi,1st,56.75
+457,"Rafia Isrcat",1721764864,2026,"Tushbhandar Mohila Degree",Rangpur,1st,21.25
+458,"Mariam Islam Mou",1926779100,2026,"Govt. M.M. City College",Khulna,1st,78.25
+459,"Humayra Hossain",1811324040,2026,"Feni Govt. College",Farmgate,1st,70.25
+460,"Shamiya Maisa",1712058162,2025,"Narsingdi Govt. College",Farmgate,2nd,33.75
+461,"Anika Binte Anwar",1748181536,2028,"Naogaon Govt. College",,1st,32.75
+462,"Hafsana Anjum Tahina",1754370490,2026,"National College of Education",Farmgate,1st,51.5
+463,"Mst. Maliha Tasnim Shorme",1786391410,2026,GBRC,Rangpur,1st,39.75
+464,"Jyoti Moni Sarker",1914025410,2026,"Govt. M.M. City College, Khulna",Khulna,1st,58.25
+465,"Mst. Sorna Khatun",1323325697,2026,"Shahzadpur Govt. College",Rajshahi,1st,38.25
+466,"Mahira Akter Raisha",1834562956,2026,"Haybathnagar A.U. Kamil Madrasha",Farmgate,1st,22.5
+467,"Moriom Akter Mili",1707272123,2025,"Carmichael College, Rangpur",Rangpur,2nd,77.5
+468,"Sayfuddin Mansur",1323166561,,,,1st,51.75
+469,"MD. Rokonuzzaman Rokon",1704976266,2026,"Cantonment College Jashore",Farmgate,1st,59.25
+470,Helium,1613328119,2026,CVGC,,1st,77.5
+471,"Md. Mehedi Hasan",1987737923,2026,"Dhaka College",Farmgate,1st,21.25
+472,"Md. Imtiaz Ahmed",1332900695,2026,"Dhaka College",Farmgate,1st,55.75
+473,Joti,1783871706,2026,"Rangpur Govt. College",Rangpur,1st,56
+474,"জান্নাতুল ফেরদৌস",1705295573,2025,"নিউ গভঃ ডিগ্রী কলেজ, রাজশাহী",রাজশাহী,2nd,64.25
+475,"Madeha Rahman",1619874321,2026,"Hajigonj Degree College",Farmgate,1st,40
+476,"Saheta Akter",1754074008,2025,DCGPSC,Farmgate,2nd,49.75
+477,Simra,1880064185,2027,MGMC,,1st,56.25
+478,"Jannatun Naim",1780623001,2025,"Saidpur Government Science College",Rangpur,2nd,70
+479,"Most. Tanjila Khatun",1734514235,2025,PMC,,2nd,73.25
+480,"Nafiul Islam",1748029240,2026,"Qadirabad Cantonment Sapper College",Rajshahi,1st,40
+481,"Samia Akter",1739587919,2026,"BMC College, Naogaon",Rajshahi,1st,37
+482,"Abdullah Al Fuad",32193201014,2026,"Khulna Alia Madrasha",,1st,26.25
+483,"Shahriar Raj",1996830956,2027,"Rajshahi Education Board Govt. Model School and College",Rajshahi,1st,51.25
+484,"আশিকুর রহমান",1875995731,2027,"Shahid AHM Kamaruzzaman Govt. Degree College",,1st,37.25
+485,"Atia Binte Azad",1746842431,2026,RGWC,Rajshahi,1st,44.25
+486,"Umme Tasnim Jerin",1301328076,2025,,,2nd,58.25
+487,"Promi Majumder",1648290510,2025,"Govt. Pioneer Girls College",Khulna,2nd,36.25
+488,"Mst. Moumi Afrin",1623209400,2026,"Sardah Government College",Rajshahi,1st,33.75
+489,"Tasnimul Hasan Sabit",1999124703,2026,"Madaripur Govt. College",Farmgate,1st,72.5
+490,"Samia Akter",1890655414,2026,"Cox's Bazar Govt. Mohila College",Chittagong,1st,69.75
+491,"Md. Yesuf Ali",1710726061,2027,"Padma Govt. College, Rajshahi",Rajshahi,1st,54.25
+492,"MD. Nahidul Islam",1830009758,2026,"Ibne Taimiya School and College",Farmgate,1st,66.5
+493,"Nazmul Hoque Shovon",1531958763,2026,"Bangladesh Noubahini",Farmgate,1st,55.25
+494,"Naysi Alam",1754384252,2026,"Abdul Kadir Mollah City College",Farmgate,1st,32
+495,"Al-Amin Islam (Opu)",1722289119,2026,"Govt. Sundarban Adarsha College",Khulna,1st,62.5
+496,Fuad,1778101770,2026,TMKM,Farmgate,1st,71.75
+497,"Miskatul Jannat Mou",1847704930,2026,"Kurigram Govt. Women's College",Rangpur,1st,66.75
+498,Mutmainnah,1798042211,2025,"Rangpur Govt. College",Rangpur,2nd,72.75
+499,,1777184729,,,,1st,75.5
+500,"Nabiha Haider",1975930922,2026,"Chattogram College",,1st,68
+501,"Chadni Ansary Mehjabin",1955664602,2026,"Govt. Pioneer Girls College",Khulna,1st,66.25
+502,"MD. Tamim Sheikh",1821264647,2026,"Khulna Govt. College, Khulna",,1st,45.25
+503,"MD. Redone Islam Rafi",1788588661,2025,QCSC,Rajshahi,2nd,53
+504,"Tasnim Alam",1889394453,2026,N.G.C,Rajshahi,1st,23.5
+505,"Romana Islam Tony",1996658286,2026,A,,2nd,50
+506,"Sanjida Afrin",1789951266,2027,"Muminunnesa (MGWC)",Mymensingh,1st,79
+507,"Tasfia Rahamat Pairin",1825729668,,"Ctg Clg",Chattogram,1st,51.75
+508,"Anwesha Rahman",1752039202,2026,"Rajshahi Govt. Women's College",Rajshahi,1st,54.25
+509,"Labiba Tabassum",1735635332,2026,AMMC,Mymensingh,1st,34
+510,Keya,1601394732,2026,SSNIC,Mymensingh,1st,26
+511,"Joythun Islam Nafisa",1967412000,2027,"Muminunnisa Govt. Women College, Mymensingh",Mymensingh,1st,27
+512,,1776928041,2026,SSNIC,Mymensingh,1st,55.5
+513,"Esrat Jahan Borno",1342709625,2027,"Naogaon Govt. College",Rajshahi,1st,24.75
+514,Nabida,1753417379,2026,VCR,Rajshahi,1st,61.75
+515,"Trisha Roy",1886077271,2026,"Juranpur Adarsha Degree College",Farmgate,1st,50.25
+516,Mostarin,1793153268,2026,"Govt. Mujibur Rahman Bhandari Women's College",Rajshahi,1st,45
+517,"Jimmi Akter Nova",1345570300,2025,"Edward College, Pabna",Rajshahi,2nd,32.25
+518,"Dilruba Akther Laboni",1897718476,2026,"Rangpur Govt. College",Rangpur,1st,46.25
+519,Joyita,1933552723,2026,"Feni Girls' Cadet College",Mymensingh,1st,50
+520,Momo,1615559753,2026,"Govt. Gurudayal College",Mymensingh,1st,37
+521,"Farhana Yasmin Esha",1408064486,2026,"Muminunnisa Govt. Women College",Mymensingh,1st,35
+522,"Sadia Afrin Mou",1340150416,2026,,,1st,32
+523,"Esrat Jahan Athoy",1780020400,2026,MGMC,Mymensingh,1st,67
+524,"Fima Akter",1758529096,2026,MGWC,,1st,70
+525,"মোছা: হুমায়রা ইসলাম যাওয়া",1346379943,2026,"কারমাইকেল কলেজ, রংপুর",রংপুর,1st,
+526,"Kiron Haldar",1755368084,2026,RAJCPSC,,1st,51.75
+527,"দিবা সরকার দেবশ্রী",1719247932,2026,"ক্যান্টনমেন্ট পাবলিক স্কুল এন্ড কলেজ, রংপুর",ফার্মগেট,1st,61.25
+528,"Labonnya Das Jothi",1946661230,2026,"Abdul Kadir Mollah City College",Farmgate,1st,60.25
+529,"Jobayer Ahmad",1890190735,2026,"Mohammadpur Govt. College",Farmgate,1st,
+530,"S.M. Mursalin",1806320582,2025,"Tamirul Millat Kamil Madrasah",Khulna,2nd,63.75
+531,"MD. Nayeem Hossen",1931489340,2025,"Satkhira Govt. College",,2nd,63.5
+532,"Tanvin Phatima Raha",1607762291,2025,"Chattogram College",Chattogram,2nd,57.25
+533,"MD. Monzurul Haque Rifat",1328894046,2026,"Govt. Edward College",Farmgate,1st,62.5
+534,"Farhanatul Tahamina",1834428532,2026,"Afajuddin Memorial College",Farmgate,1st,71.25
+535,"Md. Rifat Ahmed",1816698378,2025,"Dhaka City College",Farmgate,2nd,81
+536,"Asikur Rahman",1720949161,2026,NDC,Farmgate,1st,72
+537,"Priyasha Talukder",1796539920,2025,MGWC,Mymensingh,2nd,50
+538,"Aflatun Naeem Lisha",1349199936,2026,"R.C.C.I. P.S.C",,1st,39.25
+539,"Aish Fareha Khushi",1558085443,2026,"Shah Makhdum College",Rajshahi,1st,46.25
+540,"Sajid Hasan Ahib",1830775616,2027,ARMC,Mymensingh,1st,21.5
+541,"Zawyad Ahnaf Talukdar",1780071438,2027,NC,Mymensingh,1st,12.25
+542,"Fatema Tasnim",1736590565,2025,"Khulna Govt. Girls College",Khulna,2nd,40.25
+543,"MD: Hasan",1864340263,2026,"Ispahani Public College",Farmgate,1st,34.5
+544,"Abdullah Al Kafy",1726952957,2026,"Govt. Edward College, Pabna",Farmgate,1st,68.75
+545,"Mst. Sumaya Aktar",1747971882,2026,"Rajshahi Court College",Rajshahi,1st,45.75
+546,"Faisal Mamun",1775731839,2026,"Al-Hera Academy",Farmgate,1st,50.75
+547,"Faujia Akter Shila",1775636534,2026,"Gurudayal Govt. College",Mymensingh,1st,46
+548,"Jarin Yesmin Diba",1856437168,2026,"Cantonment College, Jashore",,1st,38.75
+549,"Samia Alam Shoha",1531801394,2025,CPSCR,Rangpur,2nd,68
+550,"Nusrat Jahan Husi",1603927623,2025,"Lions School and College",Rangpur,2nd,25
+551,"Jannatul Ferdous Mohua",1763217680,2026,"Satkhira Govt. Mohila College",Khulna,1st,65.25
+552,"Lopa Dey Ratri",1737395549,2025,"Suvashini Degree College",Khulna,2nd,54.5
+553,Aparajita,1870915952,2026,GBRC,Rangpur,1st,50
+554,Bappi,1709238301,2026,"Shekpara Dukhi Mahmud College",Mymensingh,1st,65.75
+555,"Sumaiya Raisa",1974638333,2025,"Narsingdi Govt. College",Farmgate,2nd,52
+556,"MD. Ahasanul Habib Bijoy",1572913360,2025,LGC,Rangpur,2nd,25.25
+557,"Shah Muhammad Rakib Hasan",1783148956,2026,PLSCR,Rangpur,1st,57.5
+558,"আনারুল ইসলাম আনান",1346352696,2025,"Police Lines School (PLSCR)",Rangpur,1st,27.25
+559,Al-Amin,1745238653,2025,"Govt. Science College",,2nd,42
+560,Meherin,1850896202,2026,"Principal Kazi Faruky College","EDGENIE, Farmgate",1st,31.25
+561,"মো: বাজিদ আহমেদ",1849965608,2024,,,1st,20.25
+562,Konnia,1346456129,2026,L.D.C,Rajshahi,1st,43.75
+563,"MD. Golam Rosul Riyad",1906753024,2025,"Rajshahi New Govt. Degree College",Rajshahi,2nd,46.25
+564,"MD. Bishal Hossain",1738611063,2026,"Naogaon Govt. College",Rajshahi,1st,25.25
+565,"Sumia Naznin Juhi",1334043136,2026,"Varendra College",Rajshahi,1st,18.75
+566,"Md. Afridi Rohman Khan",1309865192,2026,"Shah Makhdum College",Raj.,1st,41.75
+567,"Wasy Bin Sayeed",1813810134,2027,"Rangpur Govt. College",Rangpur,1st,53
+568,"Md. Sifat Sarker Shishir",1522139467,2025,"Gaibandha Govt. College",Rangpur,2nd,53
+569,Nusrat-E-Jahan,1309418559,2026,"Rangpur Govt. College",Rangpur,1st,64
+570,"Khadija Khatun",1730497760,2026,"Rohanpur Govt. College",Rajshahi,1st,50
+571,"Mst. Keya",1731826717,2025,"Masjid Mission Academy",Rajshahi,2nd,27
+572,"Tanimul Forhad",1963171282,2026,"Bakalia Clg",Chittagong,1st,73
+573,"Samsia Riza",1791953956,2026,"Nilphamari Govt. College",Rangpur,1st,47.75
+574,"Mst. Mittika",1747023377,2026,"Greenland Residential College",Rangpur,1st,68.75
+575,"Eshrat Hossain Ema",1307334668,2025,"Viqarunnisa Noon College",Farmgate,2nd,50
+576,"Mahzabin Haque Esha",1847700078,2026,"Saidpur Govt. Science College",Rangpur,1st,80.25
+577,"Nilanjona Roy Nishu",1325781121,2026,"Cantonment Public School and College, Lalmonirhat",Rangpur,1st,57
+578,"Tahmid Fuad",1941688187,2026,"Engineering University School and College, Dhaka",Farmgate,1st,12.25
+579,"Foysal Ahammed Abir",1401974902,2026,"Gaibandha Govt. College",Rangpur,1st,54.5
+580,"Umme Salma",1770638221,2026,,Rajshahi,1st,52.5
+581,"Mahazabin Hossain Labiba",1925674343,2025,"M.M City College, Khulna",,2nd,58.25
+582,"Sabna Akter",1304418333,2026,"Govt. Pioneer Girls College",Khulna,1st,57.25
+583,"Samiul Islam",1400250678,2025,"M.M. City College, Khulna",,2nd,58.25
+584,"Tahsinul Islam",1330204616,2028,"Rajshahi Court College",Rajshahi,1st,26
+585,"Karemoul Islam",1618684777,2025,"Kushtia Govt. College",Farmgate,2nd,72.5
+586,"Tahia Jannat Tamanna",1918434446,,"BAF Shaheen College Dhaka",Farmgate,1st,35.25
+587,"Tanha Sweety Tonney",1623047662,2026,"Sonar Bangla College",Farmgate,1st,73.75
+588,"Md. Jubaer Islam",1317132377,2026,"Kurigram Govt. College",Rangpur,1st,45
+589,"Prome Jahan",1302898846,2026,"Holy Cross College",Farmgate,1st,45.25
+590,"Mustika Tanjil",1231164148,2026,"Amena Baki Residential School & College",Rangpur,1st,53
+591,"MST. Ayesha Fariha Esha",1747385432,2026,"Nawabganj Govt. College",রাজশাহী,1st,41
+592,"Mahely Al Saiky",1728719882,2025,"Rajshahi Cantonment Board School & College",Rajshahi,2nd,45
+593,"Faiza Tasnim Nashita",1712715808,2026,RCC,Rajshahi,1st,37
+594,"Abu Sium",1805996609,2025,"Dhaka Commerce College",Farmgate,2nd,48.75
+595,"Mst. Fatema Tuz Zohura",1331458686,2025,"Rajshahi Cantonment Public School and College",Rajshahi,2nd,44.25
+596,Mim,1606864924,2025,"Rupsha Government College",Khulna,2nd,34.5
+597,"Mst. Mansura Akter Monalisa",1844430233,2026,"Saidpur Govt. Science College",Rangpur,1st,69
+598,"Marisha Sultana",1840374782,2026,JGCC,Khulna,1st,46.5
+599,"Sumaya Afrin Nadia",1772667910,2026,"Govt. Debendra College",Farmgate,1st,66.75
+600,"Afifa Tabassum",1533354293,2025,"Birshreshtha Noor Mohammad",Farmgate,2nd,44.25
+601,Sakhawat,1810357594,2027,"Rangpur Govt. College",Rangpur,1st,63.75
+602,"Jerin Tasnem",1611454607,2026,"Shamsul Haque Khan School & College",Farmgate,1st,52
+603,Nethik,1310933423,2026,DRMC,Farmgate,1st,61.25
+604,"মোছা: আফিমাতুজ জিনাত",1701562740,2026,"রংপুর সরকারি সিটি কলেজ",Rangpur,1st,63
+605,"Sejamul Islam",1636276994,2026,"Narsingdi Science College",Farmgate,1st,61.25
+606,"Noushin Masud Diya",1797383286,2025,"Abdul Kadir Mollah City College",Farmgate,2nd,51.75
+607,"Sadia Akter Tanha",1990286955,2025,"Govt. Haraganga College",Farmgate,2nd,68.25
+608,"Tanzil Sultana",1577179434,2026,"Dhaka City College",Farmgate,1st,59
+609,"Sumaia Afruja Maisha",1568817517,2026,"Holy Cross College","Tejgaon College, Farmgate",1st,56.5
+610,"Israt Jahan Mim",1830024909,2025,"Dhaka Cantonment Girls",Farmgate,2nd,68.75
+611,"Sanjeedah Islam Bepari",1751738413,2026,"Milestone College",Farmgate,1st,61
+612,"Mohammad Nahiyan",1815861156,2025,IPSC,"Kazem Ali School & College",2nd,68
+613,"Sumaiya Tasnim Himu",1894598690,2026,"Rajshahi College",Rajshahi,1st,68
+614,"Tanvir Hasan Habib",1516570283,2026,"Govt. Science College",,1st,70
+615,Akash,1732966077,2025,"Raj. Govt. City College","Rajshahi Loknath School",2nd,65.75
+616,"Sabikun Nahen Anika",1799537176,2026,"Nachole Degree College",Raj.,1st,48.75
+617,"Raisul Islam Adi",1611496718,2026,"Narsingdi Science College","Tejgaon College, Farmgate",1st,45
+618,Nowshin,1799382751,2026,GMMCCK,Khulna,1st,45
+619,"Maisha Akter Urmi",1952818434,2027,"Govt. M.M. City College, Khulna",Khulna,1st,38
+620,"Ayasha Ashrafi (Toma)",1995671767,2027,RGWC,Rajshahi,1st,14
+621,"Md. Alif",1733363038,2026,"Jonail Degree College",Farmgate,1st,
+622,হাবিবুর,1936980626,2026,GGC,Farmgate,1st,51.25
+623,"Nowshin Tabassum Aurethi",1757716976,2026,"Rajshahi College",Rajshahi,1st,60
+624,Shamim,1897968862,2026,"Adamjee Cantonment College",Farmgate,1st,67.75
+625,"Sneha Biswas",1983444721,2025,"Govt. M.M. City College, Khulna",,2nd,72.5
+626,"Mst. Israt Akter",1987232039,2025,"Rajshahi Govt. Women College",Rajshahi,2nd,42
+627,Cactus,1715350935,2025,SKCR,Rajshahi,2nd,
+628,"MST. Jannatul Maoa",1798753889,2025,"Varendra College, Rajshahi",Rajshahi,2nd,56.75
+629,"Iftekhar Nabi",1613500188,2025,"Chittagong College",,2nd,53.25
+630,"Samiya Aziz",1928200805,2026,"Satkhira Govt. College",Khulna,1st,43
+631,"Zakia Farhana",1776875363,2026,"Rajshahi Govt. City College",Rajshahi,1st,43
+632,Ikama,1611566295,2025,"Phultala Mozam Moholder College",,2nd,60.75
+633,"Mst. Afia Zannat",1787142013,2027,"New Govt. Degree College",,1st,16
+634,"মেহরাব আল মিনহাজ",1437738758,2025,"সরকারি মহসিন কলেজ",চট্টগ্রাম,2nd,72.75
+635,"MD Nazmus Sakib",1601225844,2026,"Bakalia Govt. College","Kajem Ali School",1st,41.5
+636,"Ibtesum Safa",1708502769,2026,"Chittagong College",Chattogram,1st,80.75
+637,"MD: Masrafe Islam",1346502175,2027,R.G.C,Rangpur,1st,30.5
+638,"Fatema Tarannum",1836431497,2026,"Govt. City College, CTG",Chattogram,1st,58.5
+639,"Purnima Rani Dey",1717126248,2026,"Govt. M.M. City College",Khulna,1st,69.25
+640,"Ahsan Ahmmed Afnan",1410372007,2026,"Govt. Science College",Farmgate,1st,33
+641,"MD. Samiul Haque",1783188778,2026,"Kushtia Government College",Farmgate,1st,61.25
+642,"Marzana Bintay Rahman",1920687462,2026,"Govt. Majeed Memorial City College",Khulna,1st,55.25
+643,"Mst. Tasrin Jahan",1954869568,2026,"Joypurhat Govt. Women's College",Rajshahi,1st,47.5
+644,"Mobaitatul Zannat Mounis",1314276453,2026,"Saidpur Govt. Science College",Rajshahi,1st,67.5
+645,"Nanziba Zaman",1706694847,2026,"Rajshahi College, Rajshahi",Rajshahi,1st,45.5
+646,"Arafat Ali",1307056992,2026,CPSCM,Mymensingh,1st,30
+647,"Intia Z Nahin",1821018576,2026,AMC,Mym,1st,36
+648,"Mst. Hiramoni Akhi",1972465477,2026,"Cantonment Public School and College, Lalmonirhat",Rangpur,1st,64.5
+649,"Fariha Tasnim",1976021207,2027,"New Govt. Degree College",Rajshahi,1st,36
+650,"MD. Abu Farhan",1860868371,2025,"G.G. College",Ctg,2nd,65
+651,"Yaser Arafat",1933028594,2026,"Chuadanga Govt. College",Farmgate,1st,54.25
+652,"Sunjida Haque Rani",1729744811,2025,KGMC,,2nd,45.75
+653,"Zannatun Adon Omrita",1345800413,2025,CPSCS,,2nd,20.5
+654,"Hasanul Karim",1814320564,2026,"Hathazari Govt. College",Ctg,1st,34
+655,"Md. Anowarul Azim",1725012840,2027,"Chattogram College","Chattogram Branch",1st,53
+656,"Mst. Joba Akther",1753185335,2026,"Nilphamari Govt. College",Rangpur,1st,62
+657,"MD. Bipul Hosain",1889431566,2026,"Ishwardi Govt. College",Rajshahi,1st,12.5
