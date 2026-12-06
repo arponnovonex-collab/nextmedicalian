@@ -206,13 +206,18 @@ class PublicVerificationController extends Controller
             ], 404);
         }
 
+        $obtainedMarks = (float) $matchedSnapshot->obtained_marks;
+        $isPassed = $obtainedMarks >= 40.0;
+
         return response()->json([
             'success' => true,
             'data' => [
                 'reg_no' => $student->registration_number,
                 'student_name' => $student->user?->name ?? 'N/A',
-                'merit_score' => number_format((float) $matchedSnapshot->obtained_marks, 2, '.', ''),
+                'merit_score' => number_format($obtainedMarks, 2, '.', ''),
                 'merit_position' => $matchedSnapshot->overall_merit,
+                'is_passed' => $isPassed,
+                'status' => $isPassed ? 'Passed' : 'Failed',
                 'exam_title' => $matchedExam->title,
                 'exam_code' => $matchedExam->code,
                 'published_at' => $matchedSnapshot->published_at?->format('d F, Y'),

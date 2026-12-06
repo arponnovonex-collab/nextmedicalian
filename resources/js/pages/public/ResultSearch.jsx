@@ -300,6 +300,32 @@ export default function ResultSearch() {
                       {result.merit_position}
                     </td>
                   </tr>
+                  <tr>
+                    <td
+                      className="py-2.5 px-3.5 font-bold text-[14px] sm:text-[15px] text-[#111111]"
+                      style={{
+                        backgroundColor: '#f0f48c',
+                        border: '1px solid #333333',
+                      }}
+                    >
+                      Status
+                    </td>
+                    <td
+                      className="py-2.5 px-3.5 font-bold text-[14px] sm:text-[15px]"
+                      style={{
+                        backgroundColor: '#f6f9a8',
+                        border: '1px solid #333333',
+                        color:
+                          (result.status
+                            ? result.status === 'Passed'
+                            : Number(result.merit_score) >= 40)
+                            ? '#15803d'
+                            : '#b91c1c',
+                      }}
+                    >
+                      {result.status || (Number(result.merit_score) >= 40 ? 'Passed' : 'Failed')}
+                    </td>
+                  </tr>
                 </tbody>
               </table>
             </div>

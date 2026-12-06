@@ -88,11 +88,12 @@ class PublicResultSearchTest extends TestCase
     public function test_public_search_returns_published_result_by_reg_no_and_phone(): void
     {
         $this->createStudentWithMarks('Iqbal Hossen Nishat', '01810734001', 91.50);
-        $this->createStudentWithMarks('Jannatul Ferdous', '01876121187', 78.25);
+        $this->createStudentWithMarks('Jannatul Ferdous', '01876121187', 40.00);
+        $this->createStudentWithMarks('Below Pass Student', '01876121188', 39.75);
 
         app(ResultProcessingService::class)->publishResults($this->exam->id, $this->admin);
 
-        // Search using exact 10-digit registration number
+        // Search using exact 10-digit registration number (boundary 40.00 => Passed)
         $res = $this->getJson('/api/public/results/search?reg_no=1876121187');
         $res->assertStatus(200)
             ->assertJson([
@@ -100,8 +101,25 @@ class PublicResultSearchTest extends TestCase
                 'data' => [
                     'reg_no' => '1876121187',
                     'student_name' => 'Jannatul Ferdous',
-                    'merit_score' => '78.25',
+                    'merit_score' => '40.00',
                     'merit_position' => 2,
+                    'is_passed' => true,
+                    'status' => 'Passed',
+                ],
+            ]);
+
+        // Search below 40 => Failed
+        $resFail = $this->getJson('/api/public/results/search?reg_no=1876121188');
+        $resFail->assertStatus(200)
+            ->assertJson([
+                'success' => true,
+                'data' => [
+                    'reg_no' => '1876121188',
+                    'student_name' => 'Below Pass Student',
+                    'merit_score' => '39.75',
+                    'merit_position' => 3,
+                    'is_passed' => false,
+                    'status' => 'Failed',
                 ],
             ]);
 
@@ -115,6 +133,8 @@ class PublicResultSearchTest extends TestCase
                     'student_name' => 'Iqbal Hossen Nishat',
                     'merit_score' => '91.50',
                     'merit_position' => 1,
+                    'is_passed' => true,
+                    'status' => 'Passed',
                 ],
             ]);
     }

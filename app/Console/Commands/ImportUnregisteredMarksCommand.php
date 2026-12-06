@@ -9,6 +9,7 @@ use App\Models\Marks;
 use App\Models\StudentProfile;
 use App\Models\User;
 use App\Services\PhoneNormalizationService;
+use App\Services\ResultProcessingService;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
@@ -19,7 +20,8 @@ class ImportUnregisteredMarksCommand extends Command
     protected $signature = 'students:import-unregistered-marks
                             {--csv= : Path to CSV file}
                             {--exam=NME-26 : Exam code to enroll students into}
-                            {--dry-run : Preview changes without modifying the database}';
+                            {--dry-run : Preview changes without modifying the database}
+                            {--republish : Re-publish official results snapshot if exam is already published and new marks were added}';
 
     protected $description = 'Enroll unregistered examinees and import their direct marks into NEXT MEDICALIAN EXAM 2026 without altering existing students or existing marks';
 
@@ -281,6 +283,11 @@ class ImportUnregisteredMarksCommand extends Command
             DB::transaction($process);
         }
 
+        $republished = null;
+        if (! $isDryRun && $this->option('republish') && $exam->isResultPublished() && $stats['new_marks_inserted'] > 0) {
+            $republished = app(ResultProcessingService::class)->publishResults($exam->id, $evaluator);
+        }
+
         $this->line(json_encode([
             'mode' => $isDryRun ? 'dry-run' : 'live',
             'exam' => [
@@ -290,6 +297,7 @@ class ImportUnregisteredMarksCommand extends Command
                 'status' => $exam->status,
             ],
             'stats' => $stats,
+            'republished' => $republished,
             'after_totals' => [
                 'registrations' => ExamRegistration::where('exam_id', $exam->id)->count(),
                 'marks' => Marks::whereHas('registration', fn ($q) => $q->where('exam_id', $exam->id))->count(),
