@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
-import { Lock, User, AlertCircle, ArrowRight, ShieldCheck, Sparkles, GraduationCap, MapPin, Download } from 'lucide-react';
+import { Lock, User, AlertCircle, ArrowRight, ShieldCheck, Sparkles, GraduationCap, MapPin, Download, Award } from 'lucide-react';
 
 export default function Login() {
   const [activeTab, setActiveTab] = useState('student'); // 'student' or 'staff'
@@ -181,9 +181,19 @@ export default function Login() {
           </form>
 
           {activeTab === 'student' && (
-            <div className="mt-5 p-3 bg-blue-50/80 border border-blue-100 rounded-xl flex items-center gap-2 text-xs text-blue-800">
-              <MapPin className="w-4 h-4 shrink-0 text-blue-600" />
-              <span>লগইন করলেই আপনার নির্ধারিত পরীক্ষার কেন্দ্র, আসন ও Google Maps লোকেশন দেখতে পাবেন।</span>
+            <div className="mt-5 space-y-3">
+              <Link
+                to="/result"
+                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider shadow-sm transition-colors"
+              >
+                <Award className="w-4 h-4" />
+                <span>Check NEXT MEDICALIAN Result 2026</span>
+              </Link>
+
+              <div className="p-3 bg-blue-50/80 border border-blue-100 rounded-xl flex items-center gap-2 text-xs text-blue-800">
+                <MapPin className="w-4 h-4 shrink-0 text-blue-600" />
+                <span>লগইন করলেই আপনার নির্ধারিত পরীক্ষার কেন্দ্র, আসন ও Google Maps লোকেশন দেখতে পাবেন।</span>
+              </div>
             </div>
           )}
         </div>

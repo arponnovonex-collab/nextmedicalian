@@ -30,9 +30,10 @@ import TeacherHistory from './pages/teacher/TeacherHistory';
 import StudentLayout from './pages/student/StudentLayout';
 import StudentDashboard from './pages/student/StudentDashboard';
 
-// Public Verification Pages
+// Public Verification & Result Pages
 import VerifyAdmitCard from './pages/public/VerifyAdmitCard';
 import VerifyResult from './pages/public/VerifyResult';
+import ResultSearch from './pages/public/ResultSearch';
 
 function RootRedirect() {
   const { user, loading } = useAuth();
@@ -49,8 +50,10 @@ export function App() {
     <AuthProvider>
       <BrowserRouter>
         <Routes>
-          {/* Public Authentication & Verification Routes */}
+          {/* Public Authentication, Result Search & Verification Routes */}
           <Route path="/login" element={<Login />} />
+          <Route path="/result" element={<ResultSearch />} />
+          <Route path="/results" element={<ResultSearch />} />
           <Route path="/verify/admit/:token" element={<VerifyAdmitCard />} />
           <Route path="/verify/result/:token" element={<VerifyResult />} />
 
